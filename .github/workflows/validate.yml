@@ -36,7 +36,8 @@ jobs:
 
       - name: Run validation
         env:
-          TLOSMECHANIC_KEY: ${{ secrets.TLOSMECHANIC_KEY }}
+          # On-demand refreshes only collect and publish validation data.
+          TLOSMECHANIC_KEY: ${{ github.event_name == 'schedule' && secrets.TLOSMECHANIC_KEY || '' }}
         run: python scripts/validate_bps.py > validation/latest.json
 
       - name: Run IF checker snapshot
