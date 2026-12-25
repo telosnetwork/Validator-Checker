@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:25:49.821Z",
+  "generatedAt": "2026-12-25T14:15:29.355Z",
   "networks": {
     "testnet": {
       "network": {
@@ -8,15 +8,15 @@
         "rpc": "https://testnet.telos.caleos.io",
         "chainId": "1eaa0824707c8c16bd25145493bf062aecddfeb56c736f6ba6397f3195f33c9f"
       },
-      "generatedAt": "2026-12-25T13:25:38.645Z",
-      "durationMs": 50464,
+      "generatedAt": "2026-12-25T14:15:29.355Z",
+      "durationMs": 32547,
       "overallStatus": "review",
       "info": {
-        "headBlockNum": 462594136,
-        "lastIrreversibleBlockNum": 462594134,
+        "headBlockNum": 462600154,
+        "lastIrreversibleBlockNum": 462600152,
         "libLagBlocks": 2,
-        "headBlockTime": "2026-12-25T13:24:48.000",
-        "headBlockProducer": "telosgermany",
+        "headBlockTime": "2026-12-25T14:14:57.000",
+        "headBlockProducer": "datacloudly2",
         "serverVersion": "v1.4.1",
         "chainId": "1eaa0824707c8c16bd25145493bf062aecddfeb56c736f6ba6397f3195f33c9f"
       },
@@ -28,8 +28,8 @@
         "ready": 14,
         "review": 7,
         "blocked": 0,
-        "readyRows": 16,
-        "reviewRows": 12,
+        "readyRows": 15,
+        "reviewRows": 13,
         "blockedRows": 0,
         "finalizersRegistered": 21,
         "finalizersActive": 21,
@@ -970,12 +970,12 @@
               {
                 "endpoint": "https://testnet.telos.detroitledger.tech",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "fetch failed"
               },
               {
                 "endpoint": "http://testnet.telos.detroitledger.tech",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "fetch failed"
               },
               {
                 "endpoint": "https://detroitledger.tech",
@@ -1265,7 +1265,7 @@
               {
                 "endpoint": "https://smartelos.com",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "fetch failed"
               }
             ]
           },
@@ -1730,7 +1730,7 @@
             "bpJsonUrl": "",
             "bpJsonSource": "",
             "bpJsonStatus": "error",
-            "bpJsonError": "http://169.254.169.254/latest/meta-data/iam/security-credentials/chains.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/testnet.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/bp.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/telos.json: 404 Not Found",
+            "bpJsonError": "http://169.254.169.254/latest/meta-data/iam/security-credentials/chains.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/testnet.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/bp.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/telos.json: 401 Unauthorized",
             "endpoints": [
               "http://169.254.169.254/latest/meta-data/iam/security-credentials"
             ],
@@ -1738,7 +1738,7 @@
               {
                 "endpoint": "http://169.254.169.254/latest/meta-data/iam/security-credentials",
                 "ok": false,
-                "error": "404 Not Found"
+                "error": "401 Unauthorized"
               }
             ]
           },
@@ -1749,7 +1749,7 @@
             "bpJsonUrl": "",
             "bpJsonSource": "",
             "bpJsonStatus": "error",
-            "bpJsonError": "http://169.254.169.254/latest/meta-data/iam/security-credentials/chains.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/testnet.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/bp.json: 404 Not Found | http://169.254.169.254/latest/meta-data/iam/security-credentials/telos.json: 404 Not Found",
+            "bpJsonError": "http://169.254.169.254/latest/meta-data/iam/security-credentials/chains.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/testnet.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/bp.json: 401 Unauthorized | http://169.254.169.254/latest/meta-data/iam/security-credentials/telos.json: 401 Unauthorized",
             "endpoints": [],
             "attempts": []
           },
@@ -1787,7 +1787,7 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "https://telos-testnet.cryptolions.io",
+            "endpoint": "http://telos-testnet.cryptolions.io",
             "version": "v1.2.2",
             "bpJsonUrl": "https://cryptolions.io/telos-test.json",
             "bpJsonSource": "chains.json",
@@ -1801,6 +1801,11 @@
             "attempts": [
               {
                 "endpoint": "https://telos-testnet.cryptolions.io",
+                "ok": false,
+                "error": "This operation was aborted"
+              },
+              {
+                "endpoint": "http://telos-testnet.cryptolions.io",
                 "ok": true,
                 "chainId": "1eaa0824707c8c16bd25145493bf062aecddfeb56c736f6ba6397f3195f33c9f",
                 "version": "v1.2.2",
@@ -1881,8 +1886,8 @@
             ]
           },
           "p2p": {
-            "status": "ok",
-            "label": "Handshake OK",
+            "status": "review",
+            "label": "P2P handshake failed",
             "endpoint": "testnet.telos.caleos.io:9876",
             "bpJsonUrl": "https://caleos.io/testnet-bp.json",
             "bpJsonSource": "chains.json",
@@ -1894,16 +1899,17 @@
             "attempts": [
               {
                 "endpoint": "testnet.telos.caleos.io:9876",
-                "ok": true,
-                "chainMatches": true,
-                "chainMismatch": false,
-                "error": ""
+                "ok": false,
+                "chainMatches": false,
+                "error": "connection timed out"
               }
             ]
           },
-          "status": "ok",
+          "status": "review",
           "blockers": [],
-          "warnings": []
+          "warnings": [
+            "P2P handshake failed"
+          ]
         },
         {
           "name": "teloscentral",
@@ -1951,7 +1957,7 @@
               {
                 "endpoint": "http://sslapi.teloscentral.com:8890",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "fetch failed"
               },
               {
                 "endpoint": "https://teloscentral.com",
@@ -1976,7 +1982,7 @@
                 "endpoint": "sslapi.teloscentral.com:9875",
                 "ok": false,
                 "chainMatches": false,
-                "error": "connection timed out"
+                "error": "connect EHOSTUNREACH 77.24.189.109:9875"
               }
             ]
           },
@@ -2033,7 +2039,7 @@
               {
                 "endpoint": "http://testnet2api.telosarabia.net",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "502 Bad Gateway"
               },
               {
                 "endpoint": "https://eosarabia.net",
@@ -2043,8 +2049,8 @@
             ]
           },
           "p2p": {
-            "status": "review",
-            "label": "P2P handshake failed",
+            "status": "ok",
+            "label": "Handshake OK",
             "endpoint": "testnet2p2p.telosarabia.net:9876",
             "bpJsonUrl": "https://eosarabia.net/telostest.json",
             "bpJsonSource": "chains.json",
@@ -2056,17 +2062,17 @@
             "attempts": [
               {
                 "endpoint": "testnet2p2p.telosarabia.net:9876",
-                "ok": false,
-                "chainMatches": false,
-                "error": "connection timed out"
+                "ok": true,
+                "chainMatches": true,
+                "chainMismatch": false,
+                "error": ""
               }
             ]
           },
           "status": "review",
           "blockers": [],
           "warnings": [
-            "No matching public API",
-            "P2P handshake failed"
+            "No matching public API"
           ]
         },
         {
@@ -2095,7 +2101,7 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://bp-telos-testnet.y-knot.io",
+            "endpoint": "https://bp-telos-testnet.y-knot.io",
             "version": "v1.2.2",
             "bpJsonUrl": "https://y-knot.io/telostest.json",
             "bpJsonSource": "chains.json",
@@ -2109,11 +2115,6 @@
             "attempts": [
               {
                 "endpoint": "https://bp-telos-testnet.y-knot.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://bp-telos-testnet.y-knot.io",
                 "ok": true,
                 "chainId": "1eaa0824707c8c16bd25145493bf062aecddfeb56c736f6ba6397f3195f33c9f",
                 "version": "v1.2.2",
@@ -2298,16 +2299,16 @@
         "rpc": "https://mainnet.telos.net",
         "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11"
       },
-      "generatedAt": "2026-12-25T13:25:49.821Z",
-      "durationMs": 61607,
+      "generatedAt": "2026-12-25T14:15:26.979Z",
+      "durationMs": 30114,
       "overallStatus": "review",
       "info": {
-        "headBlockNum": 506351161,
-        "lastIrreversibleBlockNum": 506351159,
+        "headBlockNum": 506357178,
+        "lastIrreversibleBlockNum": 506357176,
         "libLagBlocks": 2,
-        "headBlockTime": "2026-12-25T13:24:46.500",
-        "headBlockProducer": "votetelosusa",
-        "serverVersion": "v1.4.1",
+        "headBlockTime": "2026-12-25T14:14:55.000",
+        "headBlockProducer": "caleosblocks",
+        "serverVersion": "v1.2.3-alpha2",
         "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11"
       },
       "counts": {
@@ -2315,19 +2316,19 @@
         "scheduled": 21,
         "standby": 18,
         "producerRowsActive": 39,
-        "ready": 12,
-        "review": 9,
+        "ready": 11,
+        "review": 10,
         "blocked": 0,
-        "readyRows": 22,
-        "reviewRows": 17,
+        "readyRows": 21,
+        "reviewRows": 18,
         "blockedRows": 0,
         "finalizersRegistered": 21,
         "finalizersActive": 21,
-        "activeSpringCompatible": 16,
-        "springCompatible": 16,
-        "bpApiSpring": 16,
+        "activeSpringCompatible": 15,
+        "springCompatible": 15,
+        "bpApiSpring": 15,
         "bpApiReview": 0,
-        "bpApiUnknown": 5,
+        "bpApiUnknown": 6,
         "bpApiBlocked": 0,
         "publicP2pOk": 12,
         "publicP2pReview": 9,
@@ -2339,8 +2340,8 @@
           "key": "bp-apis",
           "label": "Spring-compatible active BPs",
           "status": "review",
-          "value": "16/21 Spring",
-          "detail": "0 review, 5 unknown, 0 blocked"
+          "value": "15/21 Spring",
+          "detail": "0 review, 6 unknown, 0 blocked"
         },
         {
           "key": "public-p2p",
@@ -2360,7 +2361,7 @@
           "key": "public-rpc",
           "label": "Public RPC Spring",
           "status": "ok",
-          "value": "v1.4.1",
+          "value": "v1.2.3-alpha2",
           "detail": "https://mainnet.telos.net reports Spring"
         },
         {
@@ -2368,7 +2369,7 @@
           "label": "Active schedule",
           "status": "ok",
           "value": "21 producers",
-          "detail": "Schedule version 8126"
+          "detail": "Schedule version 8127"
         },
         {
           "key": "features",
@@ -2663,7 +2664,7 @@
               {
                 "endpoint": "https://eosiomadrid.io/telos",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "404 Not Found"
               }
             ]
           },
@@ -2769,7 +2770,7 @@
         {
           "name": "telosgreenbp",
           "scheduleType": "active",
-          "schedulePosition": 4,
+          "schedulePosition": 3,
           "rank": 4,
           "blockSigningKey": "EOS71Jn2wt32tEru3xSaFjeMES2gXiXgGarmDeuotVUtM5Puf23b2",
           "votes": "769973135633.81347656250000000",
@@ -3296,7 +3297,7 @@
                 "endpoint": "sslapi.teloscentral.com:9876",
                 "ok": false,
                 "chainMatches": false,
-                "error": "connection timed out"
+                "error": "connect EHOSTUNREACH 77.24.189.109:9876"
               }
             ]
           },
@@ -3309,10 +3310,10 @@
         },
         {
           "name": "telosgermany",
-          "scheduleType": "standby",
-          "schedulePosition": null,
+          "scheduleType": "active",
+          "schedulePosition": 12,
           "rank": 11,
-          "blockSigningKey": "",
+          "blockSigningKey": "EOS7NVXQ1fqNLZqhYkyVjb5jrQSFWbQyLwQnVZ8zapPCdnBNDVH1w",
           "votes": "434140442101.32800292968750000",
           "votesCompact": "434.1B",
           "url": "https://genereos.io",
@@ -3381,10 +3382,10 @@
         },
         {
           "name": "amsterdam",
-          "scheduleType": "active",
-          "schedulePosition": 12,
+          "scheduleType": "standby",
+          "schedulePosition": null,
           "rank": 12,
-          "blockSigningKey": "EOS7FuLHve4xezeRyVMyGedMTg3uD6exwUA9dr8vQrCQtQrrzm1uK",
+          "blockSigningKey": "",
           "votes": "414852708766.33612060546875000",
           "votesCompact": "414.9B",
           "url": "https://telos.eosamsterdam.net",
@@ -3743,7 +3744,7 @@
         {
           "name": "cryptolions1",
           "scheduleType": "active",
-          "schedulePosition": 5,
+          "schedulePosition": 4,
           "rank": 17,
           "blockSigningKey": "EOS5hKeDPnk62zCLionSNwMebA95EpfZsJmSu1YA8V2HnakUhc6rM",
           "votes": "318201836453.53277587890625000",
@@ -3816,7 +3817,7 @@
         {
           "name": "eosiodetroit",
           "scheduleType": "active",
-          "schedulePosition": 6,
+          "schedulePosition": 5,
           "rank": 18,
           "blockSigningKey": "EOS85K67qSueCLQCcv7kgoXZR44rgDqYiZUJzyV4HULWhPMa3UU7L",
           "votes": "288974615257.31500244140625000",
@@ -3888,7 +3889,7 @@
         {
           "name": "ledgerwisete",
           "scheduleType": "active",
-          "schedulePosition": 3,
+          "schedulePosition": 2,
           "rank": 19,
           "blockSigningKey": "EOS77CkBFzx12ZY6KW2s32WH2KwPGeSKa54gFM25HiFvHR3YCtoa8",
           "votes": "264125561998.77963256835937500",
@@ -4130,7 +4131,7 @@
               {
                 "endpoint": "https://smartelos.com",
                 "ok": false,
-                "error": "This operation was aborted"
+                "error": "fetch failed"
               }
             ]
           },
@@ -4225,10 +4226,10 @@
         },
         {
           "name": "bp.alcor",
-          "scheduleType": "active",
-          "schedulePosition": 2,
+          "scheduleType": "standby",
+          "schedulePosition": null,
           "rank": 24,
-          "blockSigningKey": "EOS69ms6j761QK7V4FXMB39TYgtbsJwe3JJYsJ9GZTPmRWsrMhcWC",
+          "blockSigningKey": "",
           "votes": "76017672506.51826477050781250",
           "votesCompact": "76.0B",
           "url": "https://bp.alcor.exchange",
@@ -4298,10 +4299,10 @@
         },
         {
           "name": "datacloudly2",
-          "scheduleType": "standby",
-          "schedulePosition": null,
+          "scheduleType": "active",
+          "schedulePosition": 6,
           "rank": 25,
-          "blockSigningKey": "",
+          "blockSigningKey": "EOS7QRo51D4675EL2Hiik56VjZcxCTTuPApJWsvguf2QSDbchEJ3t",
           "votes": "48306269470.81682586669921875",
           "votesCompact": "48.3B",
           "url": "https://datacloudly.pages.dev/",
@@ -4392,8 +4393,8 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://telos.eosusa.io",
-            "version": "v1.2.2-lateblockfix",
+            "endpoint": "https://telos.eosusa.io",
+            "version": "v1.1.3",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
             "bpJsonStatus": "ok",
@@ -4406,14 +4407,9 @@
             "attempts": [
               {
                 "endpoint": "https://telos.eosusa.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
-                "version": "v1.2.2-lateblockfix",
+                "version": "v1.1.3",
                 "chainMatches": true
               }
             ]
@@ -4469,7 +4465,7 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://telos.eosusa.io",
+            "endpoint": "https://telos.eosusa.io",
             "version": "v1.2.2-lateblockfix",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -4483,11 +4479,6 @@
             "attempts": [
               {
                 "endpoint": "https://telos.eosusa.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
                 "version": "v1.2.2-lateblockfix",
@@ -4546,7 +4537,7 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://telos.eosusa.io",
+            "endpoint": "https://telos.eosusa.io",
             "version": "v1.1.3",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -4560,11 +4551,6 @@
             "attempts": [
               {
                 "endpoint": "https://telos.eosusa.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
                 "version": "v1.1.3",
@@ -4624,7 +4610,7 @@
             "status": "ok",
             "label": "Spring",
             "endpoint": "https://telos.eosusa.io",
-            "version": "v1.2.2-lateblockfix",
+            "version": "v1.1.3",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
             "bpJsonStatus": "ok",
@@ -4639,14 +4625,14 @@
                 "endpoint": "https://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
-                "version": "v1.2.2-lateblockfix",
+                "version": "v1.1.3",
                 "chainMatches": true
               }
             ]
           },
           "p2p": {
-            "status": "review",
-            "label": "P2P handshake failed",
+            "status": "ok",
+            "label": "Handshake OK",
             "endpoint": "telos.p2p.eosusa.io:9876",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -4658,17 +4644,16 @@
             "attempts": [
               {
                 "endpoint": "telos.p2p.eosusa.io:9876",
-                "ok": false,
-                "chainMatches": false,
-                "error": "connection timed out"
+                "ok": true,
+                "chainMatches": true,
+                "chainMismatch": false,
+                "error": ""
               }
             ]
           },
-          "status": "review",
+          "status": "ok",
           "blockers": [],
-          "warnings": [
-            "P2P handshake failed"
-          ]
+          "warnings": []
         },
         {
           "name": "telosusa5555",
@@ -4696,8 +4681,8 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://telos.eosusa.io",
-            "version": "v1.1.3",
+            "endpoint": "https://telos.eosusa.io",
+            "version": "v1.2.2-lateblockfix",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
             "bpJsonStatus": "ok",
@@ -4710,14 +4695,9 @@
             "attempts": [
               {
                 "endpoint": "https://telos.eosusa.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
-                "version": "v1.1.3",
+                "version": "v1.2.2-lateblockfix",
                 "chainMatches": true
               }
             ]
@@ -4774,7 +4754,7 @@
             "status": "ok",
             "label": "Spring",
             "endpoint": "https://telos.eosusa.io",
-            "version": "v1.1.3",
+            "version": "v1.2.2-lateblockfix",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
             "bpJsonStatus": "ok",
@@ -4789,7 +4769,7 @@
                 "endpoint": "https://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
-                "version": "v1.1.3",
+                "version": "v1.2.2-lateblockfix",
                 "chainMatches": true
               }
             ]
@@ -4918,7 +4898,7 @@
             "status": "ok",
             "label": "Spring",
             "endpoint": "https://telos.eosusa.io",
-            "version": "v1.2.2-lateblockfix",
+            "version": "v1.1.3",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
             "bpJsonStatus": "ok",
@@ -4933,14 +4913,14 @@
                 "endpoint": "https://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
-                "version": "v1.2.2-lateblockfix",
+                "version": "v1.1.3",
                 "chainMatches": true
               }
             ]
           },
           "p2p": {
-            "status": "ok",
-            "label": "Handshake OK",
+            "status": "review",
+            "label": "P2P handshake failed",
             "endpoint": "telos.p2p.eosusa.io:9876",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -4952,16 +4932,17 @@
             "attempts": [
               {
                 "endpoint": "telos.p2p.eosusa.io:9876",
-                "ok": true,
-                "chainMatches": true,
-                "chainMismatch": false,
-                "error": ""
+                "ok": false,
+                "chainMatches": false,
+                "error": "timed out waiting for P2P handshake"
               }
             ]
           },
-          "status": "ok",
+          "status": "review",
           "blockers": [],
-          "warnings": []
+          "warnings": [
+            "P2P handshake failed"
+          ]
         },
         {
           "name": "telosusa4444",
@@ -5011,8 +4992,8 @@
             ]
           },
           "p2p": {
-            "status": "ok",
-            "label": "Handshake OK",
+            "status": "review",
+            "label": "P2P handshake failed",
             "endpoint": "telos.p2p.eosusa.io:9876",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -5024,16 +5005,17 @@
             "attempts": [
               {
                 "endpoint": "telos.p2p.eosusa.io:9876",
-                "ok": true,
-                "chainMatches": true,
-                "chainMismatch": false,
-                "error": ""
+                "ok": false,
+                "chainMatches": false,
+                "error": "timed out waiting for P2P handshake"
               }
             ]
           },
-          "status": "ok",
+          "status": "review",
           "blockers": [],
-          "warnings": []
+          "warnings": [
+            "P2P handshake failed"
+          ]
         },
         {
           "name": "telosusa555f",
@@ -5133,7 +5115,7 @@
           "api": {
             "status": "ok",
             "label": "Spring",
-            "endpoint": "http://telos.eosusa.io",
+            "endpoint": "https://telos.eosusa.io",
             "version": "v1.2.2-lateblockfix",
             "bpJsonUrl": "https://eosusa.io/bp/telos/bp.json",
             "bpJsonSource": "chains.json",
@@ -5147,11 +5129,6 @@
             "attempts": [
               {
                 "endpoint": "https://telos.eosusa.io",
-                "ok": false,
-                "error": "This operation was aborted"
-              },
-              {
-                "endpoint": "http://telos.eosusa.io",
                 "ok": true,
                 "chainId": "4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11",
                 "version": "v1.2.2-lateblockfix",
@@ -5175,7 +5152,7 @@
                 "endpoint": "telos.p2p.eosusa.io:9876",
                 "ok": false,
                 "chainMatches": false,
-                "error": "connection timed out"
+                "error": "timed out waiting for P2P handshake"
               }
             ]
           },
